@@ -79,3 +79,21 @@ with the pinned dependencies. The Challenge is a compact specification.
 The Solution proves the selected claims without importing it.
 OpenAI Codex assisted with the argument, formal proof, internal checks and writing.
 No claim of priority or external peer review is made.
+
+## Reproducing the registered version
+
+[Palomar PALOMAR-2026-12-19-000133, v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000133&version=1) records the declarations in the
+[comparison configuration](https://github.com/Ranbaixin/palomar-mo-507680/blob/679c722b3eae930c3dde35891e82c48dddce3461/comparator.json).
+Use [this source tree](https://github.com/Ranbaixin/palomar-mo-507680/tree/679c722b3eae930c3dde35891e82c48dddce3461) with its pinned toolchain and dependencies.
+The [mechanical report](https://data.palomar-registry.org/evidence/PALOMAR-2026-12-19-000133-v1/02304c3d78a12b891805f4664ec62e421d647cf0fe5d161b1777bd7dc46bfe82/mechanical-report.json) applies to this commit.
+
+```sh
+git clone https://github.com/Ranbaixin/palomar-mo-507680.git
+cd palomar-mo-507680
+git checkout --detach 679c722b3eae930c3dde35891e82c48dddce3461
+lake build Challenge Solution
+```
+
+The build checks the local modules. See the report for the separate statement
+comparison and kernel checks. [Citation metadata](CITATION.cff) refers to the
+formalization at the pinned commit.

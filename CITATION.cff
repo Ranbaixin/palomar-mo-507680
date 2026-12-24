@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite this version for the Lean formalization. See the README for the mathematical sources."
+type: software
+title: "Counting weighted orbits of generalized Pell equations (Lean formalization)"
+authors:
+  - name: Ranbaixin
+repository-code: "https://github.com/Ranbaixin/palomar-mo-507680"
+commit: "679c722b3eae930c3dde35891e82c48dddce3461"
+url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000133&version=1"
+license: Apache-2.0
